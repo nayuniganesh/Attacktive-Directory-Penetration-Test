@@ -176,8 +176,8 @@ All activities were performed against an authorised target in a controlled envir
 
 ## Author
 
-**VAMSHI KUMAR ADAPA**
+**NAYUNI GANESH**
 
 Cybersecurity Student | Penetration Testing Enthusiast
 
-GitHub: https://github.com/vamshikumaradapa
+GitHub: https://github.com/nayuniganesh
